@@ -1,7 +1,7 @@
 import {join} from "node:path";
 import {readFile} from "node:fs/promises"
 import {fileURLToPath} from "node:url";
-import frontMatter from 'gray-matter';
+import frontMatter from '@11ty/gray-matter';
 
 const fromPage = async (name) => {
     const filePath = join(fileURLToPath(import.meta.url), '..', '..', 'docs', `${name}.md`);
