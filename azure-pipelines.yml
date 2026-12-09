@@ -21,7 +21,7 @@ stages:
       submodules: true
     - task: NodeTool@0
       inputs:
-        versionSpec: "22.x"
+        versionSpec: "22.16.0"
       displayName: "Install Node.js"
     - task: Npm@1
       displayName: "npm install"
@@ -45,7 +45,7 @@ stages:
       - task: NodeTool@0
         displayName: "Install Node.js"
         inputs:
-          versionSpec: "22.x"
+          versionSpec: "22.16.0"
       # Step 2: install node
       - task: Npm@1
         displayName: "npm install"
