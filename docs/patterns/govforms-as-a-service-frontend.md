@@ -2,7 +2,7 @@
 layout: pattern
 order: 1
 title: GovForms as a service frontend
-date: 2026-06-05 # this should be the date that the content was most recently amended or formally reviewed
+date: 2026-12-11 # this should be the date that the content was most recently amended or formally reviewed
 # use `tags: []` for no tags 
 # Note: tags must use sentence case capitalisation
 tags:
