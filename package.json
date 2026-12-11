@@ -13,7 +13,7 @@
   "type": "module",
   "contributors": [
     {
-      "name": "Michael Arnold"
+      "name": "Peter Tully"
     },
     {
       "name": "Brian Nettlingham"
@@ -26,13 +26,17 @@
     "docker:build": "docker build -t ofqual-standards-patterns ."
   },
   "engines": {
-    "node": ">=22.0.0 <23.0.0"
+    "node": ">=22.16.0 <23.0.0"
   },
   "dependencies": {
-    "@11ty/eleventy": "3.1.6",
+    "@11ty/eleventy": "3.1.8",
+    "@11ty/gray-matter": "1.0.0",
     "@x-govuk/govuk-eleventy-plugin": "9.0.2",
     "luxon": "3.7.2",
-    "parse5": "8.0.0",
-    "gray-matter": "4.0.3"
+    "parse5": "8.1.1"
+  },
+  "overrides": {
+    "gray-matter": "npm:@11ty/gray-matter@1.0.0",
+    "posthtml-parser": "0.13.1"
   }
 }
