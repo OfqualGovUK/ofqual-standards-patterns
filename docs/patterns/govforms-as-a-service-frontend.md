@@ -2,7 +2,7 @@
 layout: pattern
 order: 1
 title: GovForms as a service frontend
-date: 2026-12-11 # this should be the date that the content was most recently amended or formally reviewed
+date: 2026-12-15 # this should be the date that the content was most recently amended or formally reviewed
 # use `tags: []` for no tags 
 # Note: tags must use sentence case capitalisation
 tags:
@@ -49,17 +49,16 @@ It might be a good fit if users need to complete tasks over several visits, trac
 * pulls a limited amount of data from our systems in order to present that data in the course of the form
 * is not complex but requires a user to be able to create and track a 'case'
 
-### Before choosing another frontend
+### When to seek advice on suitability
 
-GovForms regularly adds new capabilities. If a feature appears to be missing, check the [GovForms features list](https://govform.com/features) and ask GovForms whether it already exists or whether the platform can be extended to meet the need.
+Check with Product, Digital and Data leads for suitability if your project needs:
 
-Before proceeding, it may be useful to confirm how GovForms supports services that need to:
+* complex layouts that don't fit the 'one thing per page' rule
+* to transfer lots of data to or from other Ofqual systems to use the form
+* to integrate with non-Ofqual systems
+* to integrate messaging or case-management
 
-* display a lot of data on a page or if that data needs to be placed in specific parts of the page (eg in panels)
-* transfer a lot of data to or from our APIs as the user progresses through the service
-* make a lot of API calls throughout the service journey
-* integrate with a lot of other, discrete systems
-* provide an integrated messaging service with the user
+It may still be possible to use GovForms as a frontend, but will need more investigation to make sure it is a good fit.
 
 ## User authentication
 
