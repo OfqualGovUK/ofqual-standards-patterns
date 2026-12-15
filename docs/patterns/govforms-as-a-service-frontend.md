@@ -2,7 +2,7 @@
 layout: pattern
 order: 1
 title: GovForms as a service frontend
-date: 2026-06-05 # this should be the date that the content was most recently amended or formally reviewed
+date: 2026-12-15 # this should be the date that the content was most recently amended or formally reviewed
 # use `tags: []` for no tags 
 # Note: tags must use sentence case capitalisation
 tags:
@@ -41,7 +41,7 @@ A decision to use GovForms as the frontend for a service must be by the mutual a
 
 ### GovForms might be a good fit
 
-It might be a good fit if the service:
+It might be a good fit if users need to complete tasks over several visits, track a case, communicate about it or work with records from other systems, and the service:
 
 * should look like a GOV.UK service
 * is either linear or branches based on the user's answers
@@ -49,15 +49,16 @@ It might be a good fit if the service:
 * pulls a limited amount of data from our systems in order to present that data in the course of the form
 * is not complex but requires a user to be able to create and track a 'case'
 
-### GovForms might not be a good fit
+### When to seek advice on suitability
 
-It might not be a good fit if the service needs to:
+Check with Product, Digital and Data leads for suitability if your project needs:
 
-* display a lot of data on a page or if that data needs to be placed in specific parts of the page (eg in panels)
-* transfer a lot of data to or from our APIs as the user progresses through the service
-* make a lot of API calls throughout the service journey
-* integrate with a lot of other, discrete systems
-* provide an integrated messaging service with the user
+* complex layouts that don't fit the 'one thing per page' rule
+* to transfer lots of data to or from other Ofqual systems to use the form
+* to integrate with non-Ofqual systems
+* to integrate messaging or case-management
+
+It may still be possible to use GovForms as a frontend, but will need more investigation to make sure it is a good fit.
 
 ## User authentication
 
@@ -100,7 +101,7 @@ It is good practice to include a matching or representative API response as a mo
 
 ## Testing
 
-Since APIs cannot be used in the GovForms prototyping environment, all pre-production testing must be done in the GovForms QA environment.
+Use the prototype to check questions, routing and validation with mock API responses. Use QA to test sign-in and connections to our systems.
 
 Where the form needs to interact with different Ofqual services in QA and production, e.g. for testing APIs vs production APIs, these endpoints and secrets should be defined as environment variables and secrets within the library settings. There are separate sections for QA and production so the system can automatically swap between them when the form is deployed to QA or production.
 
